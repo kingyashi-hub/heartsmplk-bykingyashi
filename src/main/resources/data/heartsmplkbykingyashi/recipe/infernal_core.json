@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:blaze_powder",
+  "minecraft:blaze_powder",
+  "minecraft:blaze_powder",
+  "minecraft:blaze_powder",
+  "minecraft:magma_cream",
+  "minecraft:magma_cream",
+  "minecraft:magma_cream",
+  "minecraft:magma_cream",
+  "minecraft:netherite_scrap"
+ ],
+ "result": {
+  "id": "heartsmplkbykingyashi:infernal_core",
+  "count": 1
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:prismarine_shard",
+  "minecraft:prismarine_shard",
+  "minecraft:prismarine_shard",
+  "minecraft:prismarine_shard",
+  "minecraft:nautilus_shell",
+  "minecraft:nautilus_shell",
+  "minecraft:nautilus_shell",
+  "minecraft:nautilus_shell",
+  "minecraft:heart_of_the_sea"
+ ],
+ "result": {
+  "id": "heartsmplkbykingyashi:abyssal_core",
+  "count": 1
+ }
+}

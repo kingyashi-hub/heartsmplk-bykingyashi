@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:soul_sand",
+  "minecraft:soul_sand",
+  "minecraft:soul_sand",
+  "minecraft:soul_sand",
+  "minecraft:ghast_tear",
+  "minecraft:ghast_tear",
+  "minecraft:ghast_tear",
+  "minecraft:ghast_tear",
+  "minecraft:echo_shard"
+ ],
+ "result": {
+  "id": "heartsmplkbykingyashi:soul_core",
+  "count": 1
+ }
+}
