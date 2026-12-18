@@ -130,7 +130,7 @@ final class Bosses {
             };
         }
 
-        EntityType<? extends Mob> clone() {
+        EntityType<? extends Mob> cloneBody() {
             return this == ARCANIST ? EntityType.ILLUSIONER : EntityType.VINDICATOR;
         }
 
@@ -372,7 +372,7 @@ final class Bosses {
             case CLONES -> {
                 f.minions.removeIf(m -> !m.isAlive());
                 for (int i = 0; i < 2 && f.minions.size() < 6; i++) {
-                    Mob clone = f.type.clone().create(level, EntitySpawnReason.MOB_SUMMONED);
+                    Mob clone = f.type.cloneBody().create(level, EntitySpawnReason.MOB_SUMMONED);
                     if (clone == null) return;
                     clone.snapTo(target.getX() + (i == 0 ? 3 : -3), target.getY(), target.getZ());
                     set(clone, Attributes.MAX_HEALTH, 30);
